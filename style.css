@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Be Vietnam Pro", Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background-color: #F7F7F8;
+}
+
+header{
+    padding: 20px;
+}
+
+.promo-slide{
+    background-color: #FF9500;
+    color: #FFFFFF;
+    display: flex;
+    padding: 10px 0;
+    border-radius: 6px;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+    font-size: 14px;
+}
+
+.nav-items{
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 60px 20px;
+}
+
+.nav-items div{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-items ul{
+    display: flex;
+    list-style: none;
+    gap: 26px;
+}
+.list-link{
+    text-decoration: none;
+    color: #262626;
+}
+
+.auth a{
+    text-decoration: none;
+}
+
+.sign-up{
+    color: #262626;
+}
+
+.login-btn{
+    background-color: #FF9500;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 12px 24px;
+}
+
+.burger{
+    display: none;
+}
+
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 48px;
+}
+
+.anything{
+    position: relative;
+}
+
+.lines{
+    position:absolute ;
+    bottom: 60px;
+    left: -30px;
+}
+
+.unlock{
+    color: #FF9500;
+}
+
+.main-title{
+    display: flex;
+    background-color: #FCFCFD;
+    gap: 3px;
+    padding: 12px 24px 12px 12px;
+}
+
+.main-title h1{
+    font-size: 36px;
+    font-weight:600;
+    
+}
+
+.sub-title{
+    font-size: 28px;
+    font-weight: 500;
+    padding-top: 16px;
+    padding-bottom: 6px;
+}
+.learn-text{
+    font-size: 16px;
+    text-align: center;
+}
+.button{
+    padding-top: 50px;
+    display: flex;
+    gap: 12px;
+}
+
+.button a{
+    text-decoration: none;
+    font-weight: 600;
+}
+.explore{
+    color: #FFFFFF;
+    background-color:#FF9500;
+    padding: 14px 20px;
+    border-radius: 6px;
+}
+.pricing{
+    background-color:#FFFFFF ;
+    padding: 14px 20px;
+    color: #262626;
+    border-radius: 6px;
+
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    gap: 70px;
+    width: calc(100% - 160px);
+    margin: 70px 80px 0;
+    padding: 20px;
+    overflow: auto;
+}
+
+.tutorial{
+    overflow: hidden;
+    border-radius: 10px;
+    width: calc(100% - 160px);
+    margin: 80px;
+}
+
+.tutorial-video{
+    width: 100%;
+    height: 500px;
+}
+
+/* Responsiveness */
+
+@media(max-width: 600px){
+.promo-slide{
+    margin: 16px;
+}    
+.nav-items{
+    padding: 16px 16px 20px;
+
+}
+.nav-items ul{
+display: none;
+}
+
+
+.main-title h1{
+    font-size: 16px;
+    font-weight: 600;
+    
+}
+
+
+.main-title{
+    padding:  14px 14px;
+    align-items:center;
+
+}
+
+.sub-title{
+    font-size: 24px;
+    text-align: center;
+    line-height: 150%;
+}
+.burger{
+    display: block;
+}
+
+.learn-text{
+    font-size: 14px;
+    width: 70%;
+    margin: 0 auto;
+    line-height: 150%;
+
+}
+.container{
+    width: calc(100% - 32px);
+    margin: 30px 16px 0;
+    overflow: auto;
+}
+
+.tutorial{
+    width: calc(100% - 32px);
+    margin: 16px 16px 500px;
+}
+}
