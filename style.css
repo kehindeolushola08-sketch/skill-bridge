@@ -156,6 +156,44 @@ header{
     height: 500px;
 }
 
+.benefit{
+font-weight: 600;
+font-size: 28px;
+padding:1px 50px;
+}
+.lorem{
+    display: flex;
+    padding: 16px 50px;   
+}
+
+.viewall{
+    padding: 4px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    min-width: 80px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.viewall a{
+     text-decoration: none;
+    color: #262626;
+}
+.lesson{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 60px;
+    padding: 16px 50px;
+}
+.box{
+    height: 200px;
+    background-color: #FFF;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+
 /* Responsiveness */
 
 @media(max-width: 600px){
